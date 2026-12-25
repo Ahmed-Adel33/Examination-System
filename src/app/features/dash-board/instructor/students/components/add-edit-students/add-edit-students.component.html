@@ -1,0 +1,72 @@
+<section>
+  <!-- Header -->
+  <div class="d-flex justify-content-between dialouge-title">
+    <div class="w-75 px-4 title">
+      <p class="mb-0" *ngIf="action === 'edit'">Update Student</p>
+      <p class="mb-0" *ngIf="action === 'add'">Set up a new Student</p>
+    </div>
+
+    <div class="header-button px-3">
+      <button type="submit" (click)="onSubmit()" [disabled]="form.invalid">
+        <i class="pi pi-check save" style="color: black"></i>
+      </button>
+    </div>
+
+    <div class="header-button px-3">
+      <button (click)="closeDialog()">
+        <i class="pi pi-times close" style="color: black"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Form Body -->
+  <div class="py-3 input-wrapper mt-2">
+    <form [formGroup]="form"ئئ>
+
+      <!-- Student Dropdown -->
+      <div class="card flex justify-center w-100 my-4 position-relative">
+        <p-dropdown
+          formControlName="student"
+          [options]="students"
+          optionLabel="first_name"
+          optionValue="_id"
+          [filter]="true"
+          [showClear]="true"
+          placeholder="Select Student"
+          class="w-100  select-en"
+        >
+          <ng-template let-s pTemplate="item">
+            {{ getFullName(s) }}
+          </ng-template>
+        </p-dropdown>
+
+        <p
+          class="input-label px-1 d-flex align-items-center justify-content-center input-label-en"
+        >
+          Student
+        </p>
+      </div>
+
+      <!-- Group Dropdown -->
+      <div class="card flex justify-center w-100 my-4 position-relative">
+        <p-dropdown
+          formControlName="group"
+          [options]="groups"
+          optionLabel="name"
+          optionValue="_id"
+          [filter]="true"
+          [showClear]="true"
+          placeholder="Select Group"
+          class="w-100 position-relative select-en "
+        >
+        </p-dropdown>
+
+        <p
+          class="input-label px-1 d-flex align-items-center justify-content-center input-label-en"
+        >
+          Group
+        </p>
+      </div>
+    </form>
+  </div>
+</section>

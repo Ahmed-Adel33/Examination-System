@@ -1,0 +1,191 @@
+{
+    "auth":{
+        "Your first name":"Your first name",
+        "Your last name":"Your last name",
+        "Placeholder_firstName":"Type Your First Name",
+        "Placeholder_lastName":"Type Your Last Name",
+        "Registered email address":"Registered email address",
+        "Placeholder_email":"Type Your Email",
+        "Placeholder_password":"Type Your Password",
+        "Your_role":"Your role",
+        "Choose_Role":"Choose your Role",
+        "Enter_Password":"Enter your Password",
+        "Sign Up":"Sign Up",
+        "Sign In":"Sign In",
+        "Forget password":"Forget password",
+        "click" : "click here",
+        "send email" : "send email",
+        "Continue your learning journey with QuizWiz":"Continue your learning journey with QuizWiz",
+        "Reset":"Reset",
+        "Placeholder_otp":"Enter your otp",
+        "OTP":"OTP",
+        "header_resetPass":"Reset password",
+        "FirstNameRequired": "First name is required",
+        "LastNameRequired": "Last name is required",
+        "EmailRequired": "Email is required",
+        "EmailInvalid": "Please enter email like example@gmail.com",
+        "RoleRequired": "Role is required",
+        "PasswordRequired": "Password is required"
+    },
+    "sidebar":{
+        "Dashboard": "Dashboard",
+        "Groups": "Groups",
+        "Quizzes": "Quizzes",
+        "Results": "Results",
+        "Help": "Help",
+        "Students": "Students",
+    "home": "Home"
+    },
+    "home": {
+        "Top_5_Students": "Top 5 Students",
+        "All_Students": "All Students",
+        "Upcoming_Quizzes": "Upcoming 5 quizzes",
+        "Quiz_Directory": "Quiz directory"
+},
+"student":{
+  "StudentList": "Student List",
+  "AddStudent": "Add Student"
+},
+"Student":"Student",
+"Instructor":"Instructor",
+  "homeNav": {
+    "dashboard": "Dashboard",
+    "newQuiz": "New quiz",
+    "settings":"Profile Settings",
+    "existing":"Log Out"
+  },
+  "add-edit":{
+    "Set up a new Group": "Set up a new Group",
+    "Update Your Group": "Update Your Group",
+    "Group Name":"Group Name",
+    "Select Student":"Select Student"
+  },
+  "group":{
+    "Groups list":"Groups list",
+    "Add Group":"Add Group"
+  },
+  "quiz-overView":{
+        "setup_new_quiz": "Set up a new quiz",
+        "question_bank": "Question Bank",
+        "upcoming_quizzes": "Upcoming quizzes",
+        "completed_quizzes": "Completed Quizzes",
+        "all_quizzes": "All Quizes",
+        "Title": "Title",
+        "GroupName": "Group name",
+        "no-Of-person":"No. of persons in group",
+        "Date":"Date",
+        "NoData":"No Data To display"
+  },
+  "list_quiz": {
+    "duration": "Duration",
+    "number_of_questions": "Number of questions",
+    "score_per_question": "Score per question",
+    "description": "Description",
+    "question_bank_used": "Question bank used",
+    "edit": "Edit"
+  },
+    "add_quiz": {
+    "title": "Set up a new quiz",
+    "quiz_title": "Title",
+    "score_per_question": "Score per question",
+    "number_of_questions": "No. of questions",
+    "duration": "Duration (in minutes)",
+    "description": "Description",
+    "schedule": "Schedule",
+    "group_name": "Group name",
+    "category_type": "Category type",
+    "difficulty_level": "Difficulty level",
+    "Update Your quiz":"Update Your quiz",
+    "Quiz was successfully created":"Quiz was successfully created",
+    "close":"Close",
+    "code":"code",
+    "joinQuiz":"Join Quiz"
+  },
+  "question":{
+      "title":"Title",
+      "Placeholder_title":"Enter title question",
+      "Placeholder_description":"Enter description question",
+      "Placeholder_select":"Select a Right Answer",
+      "Placeholder_selectType":"Select a Type Questions",
+      "Placeholder_selectDifficulty":"Select a Difficulty Level",
+      "Description":"Description",
+      "RightAnswer":"Right Answer",
+      "Update":"Update",
+      "Add":"Add",
+      "save": "Save",
+      "buttonAdd": "Add Question",
+      "status":"Status",
+      "BankQuestions":"Bank Of Questions",
+      "options":{
+        "A":"A",
+        "B":"B",
+        "C":"C",
+        "D":"D"
+      },
+      "CategoryType":"Category Type",
+      "type":{
+        "FrontEnd":"Front End",
+        "BackEnd":"Back End",
+        "DevOps":"DevOps"
+      },
+      "DifficultyLevel":"Difficulty level",
+      "level":{
+        "Easy":"Easy",
+        "Hard":"Hard",
+        "Medium":"Medium"
+      },
+      "Points":"Points",
+      "Actions":"Actions"
+    },
+    "result":{
+      "name":"Student Name",
+      "score":"Score",
+      "date":"Time Submitted",
+      "Completed Quizzes": "Completed Quizzes",
+      "View":"View",
+      "No. of Participants":"No. of person in group",
+      "Participants":"Participants",
+      "GroupName":"Group name",
+      "Title":"Title",
+      "Date":"Date",
+      "status":"Status",
+      "Quiz results":"Quiz results"
+    },
+    "profile":{
+      "Profile Settings":"Profile Settings",
+      "FullName":"Full Name",
+      "Email":"Email",
+      "Role":"Role",
+      "Group":"Group Name",
+      "ProfileInfo":"Profile Info",
+      "ProfileInformation":"Profile Information",
+      "UpdateProfile":"Update Profile",
+      "ChangePassword":"Change Password",
+      "OldPassword":"Old Password",
+      "NewPassword":"New Password",
+      "PasswordUpdated":"Password updated successfully",
+      "ProfileUpdated":"Profile updated successfully",
+      "save":"Save",
+      "Update":"Update"
+    },
+     "QUIZ": {
+    "Question": "Question",
+    "Back": "Back",
+    "Next": "Next",
+    "Submit": "Submit",
+    "Quiz": "Quiz",
+    "Select_Answer": "Select your answer",
+    "No_Question": "No questions available",
+    "Question_Title": "Question Title"
+  },
+  "ADD_QUIZ": {
+    "Join_Quiz": "Join Quiz",
+    "Input_Message": "Input the code received for the quiz below to join",
+    "Code": "Quiz Code"
+  },
+   "QUIZ_STATUS": {
+    "Joined_Successfully": "Quiz joined successfully",
+    "Join_Now": "Join Now"
+  }
+
+}
